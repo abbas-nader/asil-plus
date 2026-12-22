@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اصیل پلاس | اصالت محصول، انتخاب آگاهانه</title>
+<meta name="description" content="مطالبی برای شناخت بهتر اصالت کالا، سلامت محصولات غذایی و نشان سیب سلامت.">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#12422f">
+<script>
+  (function () {
+    var saved; try { saved = localStorage.getItem("asil-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.dataset.theme = dark ? "dark" : "light";
+    document.documentElement.classList.add("js");
+  })();
+</script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+</svg>
+
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>
+
+<div class="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#home">اصیل پلاس</a>
+    <nav class="main-nav" aria-label="منوی اصلی">
+      <ul>
+        <li><a href="#home" aria-current="location">خانه</a></li>
+        <li><a href="#articles">مقالات</a></li>
+        <li><button type="button" data-soon>خدمات</button></li>
+        <li><a href="#about">درباره ما</a></li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="تم تاریک" aria-pressed="false"><svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 019.500 4 8.500 8.500 0 1020 14.500z"/></svg><svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<div id="view-home">
+  <section class="container hero" id="home" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title"><span>اصالت محصول،</span> <span>انتخاب آگاهانه</span></h1>
+      <p>در اصیل پلاس دربارهٔ اصالت کالا، سلامت و نشانه‌های روی بسته‌بندی می‌خوانید؛ از بررسی برچسب‌ها تا شناخت نشان سیب سلامت.</p>
+      <a class="btn" href="#about">آشنایی با ما <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <img class="hero-image" src="images/hero.webp" width="723" height="709" alt="دو دست، پاکت کاغذی محصولی با برچسب بارکد را نگه داشته‌اند">
+  </section>
+
+  <section class="container section" id="glance" aria-labelledby="glance-title">
+    <h2 id="glance-title">اصیل پلاس در یک نگاه</h2>
+    <div class="glance">
+      <article>
+        <h3>اهداف</h3>
+        <p>به خریداران کمک می‌کنیم نشانه‌های اصالت کالا را بشناسند و آگاهانه‌تر خرید کنند.</p>
+      </article>
+      <article>
+        <h3>مأموریت</h3>
+        <p>اطلاعات تخصصی دربارهٔ اصالت و سلامت کالا را به زبان ساده و کاربردی توضیح می‌دهیم.</p>
+      </article>
+      <article>
+        <h3>فعالیت‌ها</h3>
+        <p>دربارهٔ اصالت کالا، ایمنی مواد غذایی و خواندن برچسب محصولات، راهنما و مقاله منتشر می‌کنیم.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="container section" id="articles" aria-labelledby="articles-title">
+    <div class="section-head">
+      <h2 id="articles-title">تازه‌ترین مقالات</h2>
+      <a class="text-link" href="#" data-soon><span>مشاهدهٔ همهٔ مقالات</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="articles">
+      <article class="card">
+        <img src="images/article-barcode.webp" width="988" height="522" loading="lazy" alt="ذره‌بین روی بارکد یک جعبهٔ محصول">
+        <div class="card-body">
+          <h3>چطور اصالت کالا را بررسی کنیم؟</h3>
+          <p>راهنمایی کوتاه برای خواندن اطلاعات و شناسهٔ روی بسته‌بندی.</p>
+          <button class="text-link" type="button" data-preview aria-haspopup="dialog" aria-label="ادامهٔ مطلب: چطور اصالت کالا را بررسی کنیم؟"><span>ادامهٔ مطلب</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/article-apple.webp" width="988" height="522" loading="lazy" alt="یک سیب سبز کنار جعبهٔ بسته‌بندی کرم‌رنگ">
+        <div class="card-body">
+          <h3>نشان سیب سلامت چیست؟</h3>
+          <p>آشنایی با مفهوم نشان سیب سلامت و جای آن روی بسته‌بندی.</p>
+          <button class="text-link" type="button" data-preview aria-haspopup="dialog" aria-label="ادامهٔ مطلب: نشان سیب سلامت چیست؟"><span>ادامهٔ مطلب</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/article-shopping.webp" width="988" height="522" loading="lazy" alt="کیسهٔ پارچه‌ای پر از سبزی، نان، غلات و گلابی">
+        <div class="card-body">
+          <h3>پیش از خرید به چه نکاتی توجه کنیم؟</h3>
+          <p>چند بررسی ساده برای انتخاب آگاهانه‌تر محصولات غذایی.</p>
+          <button class="text-link" type="button" data-preview aria-haspopup="dialog" aria-label="ادامهٔ مطلب: پیش از خرید به چه نکاتی توجه کنیم؟"><span>ادامهٔ مطلب</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </article>
+    </div>
+  </section>
+</div>
+
+<div id="view-about">
+  <section class="container section intro" aria-labelledby="about-h1">
+    <div>
+      <h1 id="about-h1" tabindex="-1">معرفی اصیل</h1>
+      <p>در این بخش با هویت اصیل پلاس و نگاه آن به اصالت، کیفیت و انتخاب آگاهانه آشنا می‌شوید. معرفی مجموعه از این پرسش شروع می‌شود: چه چیزهایی برای ما مهم‌اند و چگونه این نگاه در فعالیت‌ها و خدمات بازتاب پیدا می‌کند؟ بخش‌های بعدی ماموریت، چشم‌انداز و ارزش‌های مجموعه را توضیح می‌دهند.</p>
+    </div>
+    <img src="images/about-olives.webp" width="990" height="546" alt="شاخهٔ زیتون و کاسه‌ای چوبی پر از زیتون سبز روی پارچهٔ کتان">
+  </section>
+
+  <section class="container section" aria-labelledby="mv-title">
+    <h2 id="mv-title">ماموریت و چشم‌انداز</h2>
+    <div class="duo">
+      <article><h3>ماموریت</h3><p>کمک به انتخاب آگاهانه با ارائهٔ اطلاعات روشن و قابل‌فهم دربارهٔ کیفیت و اصالت.</p></article>
+      <article><h3>چشم‌انداز</h3><p>رواج انتخاب‌هایی که در آن‌ها کیفیت و اصالت به‌سادگی فهمیده و مقایسه شوند.</p></article>
+    </div>
+  </section>
+  <section class="container section" aria-labelledby="gv-title">
+    <h2 id="gv-title">اهداف و ارزش‌ها</h2>
+    <div class="duo">
+      <article><h3>اهداف</h3><p>روشن‌تر کردن معیارهای کیفیت و ساده‌تر کردن دسترسی به اطلاعات موردنیاز برای تصمیم‌گیری.</p></article>
+      <article><h3>ارزش‌ها</h3><p>اصالت، شفافیت و توجه به نیاز مخاطب، معیارهایی برای سنجیدن تصمیم‌ها و شیوهٔ ارتباط ما هستند.</p></article>
+    </div>
+  </section>
+
+  <section class="container section" aria-labelledby="work-title">
+    <h2 id="work-title">فعالیت و خدمات</h2>
+    <div class="articles">
+      <article class="card">
+        <img src="images/service-products.webp" width="984" height="484" loading="lazy" alt="تنگ و کاسهٔ روغن زیتون کنار شاخهٔ زیتون">
+        <div class="card-body"><h3>آشنایی با محصولات</h3><p>نگاهی به ویژگی‌ها و کاربردهای محصولات.</p></div>
+      </article>
+      <article class="card">
+        <img src="images/service-quality.webp" width="984" height="484" loading="lazy" alt="دو کاسهٔ سفالی پر از عدس و گندم">
+        <div class="card-body"><h3>راهنمای کیفیت</h3><p>نکته‌هایی برای شناخت معیارهای کیفیت.</p></div>
+      </article>
+      <article class="card">
+        <img src="images/service-education.webp" width="984" height="484" loading="lazy" alt="دفتر باز با صفحه‌های سفید، مداد و شاخهٔ زیتون">
+        <div class="card-body"><h3>محتوای آموزشی</h3><p>مطالبی دربارهٔ سلامت و انتخاب آگاهانه.</p></div>
+      </article>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer" id="footer-home">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <h2>اصیل پلاس</h2>
+      <p>مطالبی برای شناخت بهتر اصالت کالا و سلامت محصولات غذایی.</p>
+    </div>
+    <nav class="footer-nav" aria-labelledby="quick-title">
+      <h2 id="quick-title">دسترسی سریع</h2>
+      <ul>
+        <li><a href="#home">خانه</a></li>
+        <li><a href="#articles">مقالات</a></li>
+        <li><button type="button" data-soon>خدمات</button></li>
+        <li><a href="#about">درباره ما</a></li>
+      </ul>
+    </nav>
+    <!-- نشانی‌های واقعی را جای # بگذارید و data-soon را حذف کنید -->
+    <ul class="social">
+      <li><a href="#" data-soon aria-label="اینستاگرام"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.500 6.500h.01"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="ایکس (توییتر)"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4l11.500 16H20L8.500 4zM4 20l6.800-7.200M20 4l-6.800 7.200"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="تماس تلفنی"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="ایمیل"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 7l8.500 6 8.500-6"/></svg></a></li>
+    </ul>
+  </div>
+</footer>
+
+<footer class="site-footer" id="footer-about">
+  <div class="container footer-inner">
+    <div class="footer-logo">اصیل پلاس</div>
+    <div class="footer-brand">
+      <h2>دربارهٔ مجموعه</h2>
+      <p>آشنایی با اصیل پلاس، رویکرد مجموعه و زمینه‌های فعالیت و خدمات آن.</p>
+    </div>
+    <div>
+      <h2>راه‌های ارتباطی</h2>
+    <ul class="social">
+      <li><a href="#" data-soon aria-label="اینستاگرام"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.500 6.500h.01"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="تلگرام"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="تماس تلفنی"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.500 1.500a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg></a></li>
+      <li><a href="#" data-soon aria-label="ایمیل"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 7l8.500 6 8.500-6"/></svg></a></li>
+    </ul>
+    </div>
+  </div>
+</footer>
+
+<noscript><style>#footer-about{display:none}</style></noscript>
+
+<button class="to-top" type="button" aria-label="بازگشت به بالای صفحه" hidden>
+  <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<div class="toast" role="status"></div>
+
+<nav class="dots" aria-label="بخش‌های این صفحه"></nav>
+
+<dialog id="preview" class="preview" aria-labelledby="preview-title">
+  <img src="data:," alt="">
+  <div class="preview-body">
+    <h2 id="preview-title"></h2>
+    <p class="lead"></p>
+    <p class="note">متن کامل این مقاله به‌زودی منتشر می‌شود.</p>
+    <div class="preview-actions">
+      <div>
+        <button class="icon-btn flip" type="button" data-prev aria-label="مقالهٔ قبلی"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="icon-btn" type="button" data-next aria-label="مقالهٔ بعدی"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+      </div>
+      <button class="icon-btn close" type="button" aria-label="بستن"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+</dialog>
+
+</body>
+</html>
