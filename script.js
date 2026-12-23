@@ -223,6 +223,7 @@
   function setTheme(theme) {
     rootEl.dataset.theme = theme;
     themeButton.setAttribute("aria-pressed", String(theme === "dark"));
+    themeButton.setAttribute("aria-label", theme === "dark" ? "فعال‌سازی تم روشن" : "فعال‌سازی تم تاریک");
   }
   themeButton.addEventListener("click", () => {
     const theme = rootEl.dataset.theme === "dark" ? "light" : "dark";
