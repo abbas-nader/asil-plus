@@ -341,3 +341,6 @@ html:not(.js) .main-nav a[aria-current]{background:rgb(255 255 255/.14)}
 
 /* انتقال نرم هنگام جابه‌جایی بین صفحه‌ها */
 @media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+
+/* کنتراست لینک متنی هنگام هاور در تم تاریک */
+:root[data-theme="dark"] .text-link:hover{color:var(--accent)}
