@@ -181,13 +181,8 @@ button{font:inherit;cursor:pointer}
 #view-about .card img{aspect-ratio:2}
 #view-about .card-body{padding-bottom:1.25rem}
 #view-about .card p{margin-bottom:0}
-#footer-about .footer-inner{grid-template-columns:1fr 1.2fr}
-#footer-about h2{font-size:1.05rem}
-#footer-about p{max-width:21rem;margin-top:.25rem}
-#footer-about .social{margin-top:.6rem}
-.footer-logo{display:flex;align-items:center;gap:.6rem;color:var(--white);font-size:1.6rem;font-weight:800;white-space:nowrap}
 @media (max-width:700px){
-  .intro,.duo,#footer-about .footer-inner{grid-template-columns:1fr}
+  .intro,.duo{grid-template-columns:1fr}
   .intro{gap:1.25rem}
 }
 
