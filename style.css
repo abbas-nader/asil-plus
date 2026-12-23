@@ -140,7 +140,7 @@ button{font:inherit;cursor:pointer}
 @media (max-width:1000px){
   .header-inner{grid-template-columns:auto 1fr}
   .main-nav{justify-self:center}
-  .footer-inner{grid-template-columns:1.2fr 1fr auto;gap:1.25rem}
+  .footer-inner{grid-template-columns:1.2fr 1fr;gap:1.25rem}
   .footer-nav ul{column-gap:.5rem}
 }
 
