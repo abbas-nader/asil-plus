@@ -163,6 +163,7 @@ button{font:inherit;cursor:pointer}
   .glance,.articles{grid-template-columns:repeat(2,minmax(0,1fr))}
   .footer-inner{grid-template-columns:1fr;gap:1.25rem}
   .footer-brand{column-gap:.75rem}
+  .footer-brand h2{font-size:1.35rem}
   .social{gap:.25rem}
   .site-footer{padding-block:1.75rem 5rem}
 }
