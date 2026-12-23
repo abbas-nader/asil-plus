@@ -399,3 +399,23 @@ html:not(.js) .main-nav a[aria-current]{background:rgb(255 255 255/.14)}
 @media (max-width:360px){
   .footer-inner>.social{display:grid;grid-template-columns:repeat(4,44px);gap:.25rem}
 }
+
+
+/* صفحات مستقل مقالات */
+.article-page{max-width:860px;margin-inline:auto;padding-block:clamp(2rem,5vw,4rem)}
+.breadcrumbs{font-size:.9rem;color:var(--text);margin-bottom:1.25rem}
+.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:0}
+.breadcrumbs li+li::before{content:"/";margin-inline-end:.45rem;color:var(--text)}
+.article-page h1{font-size:clamp(1.7rem,3.8vw,2.5rem);line-height:1.7;color:var(--ink)}
+.article-meta{color:var(--text);font-size:.9rem;margin:.5rem 0 1.5rem}
+.article-cover{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:16px;margin-block:1rem 2rem}
+.article-content{font-size:1rem;line-height:2.2;color:var(--text)}
+.article-content h2{font-size:clamp(1.25rem,2.4vw,1.65rem);color:var(--ink);margin:2rem 0 .65rem}
+.article-content h3{font-size:1.1rem;color:var(--ink);margin:1.4rem 0 .4rem}
+.article-content p,.article-content ul,.article-content ol{margin-block:.65rem}
+.article-content li{margin-block:.35rem}
+.article-content a,.article-related a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+.article-note{padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-block:1.5rem}
+.article-related{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.5rem}
+.article-related ul{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;list-style:none;padding:0}
+@media(max-width:700px){.article-page{padding-block:1.5rem}.article-cover{aspect-ratio:4/3}}

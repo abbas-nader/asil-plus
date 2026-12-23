@@ -19,13 +19,14 @@
 
   // مشخص کردن بخش فعال در منو هنگام اسکرول
   function onScroll() {
-    toTop.hidden = window.scrollY < 500;
+    if (toTop) toTop.hidden = window.scrollY < 500;
     if (isAbout) return;
     if (chosen) return setCurrent(chosen);
     const line = header.offsetHeight + 120;
     let current = "home";
     ["glance", "articles"].forEach(id => {
-      if (document.getElementById(id).getBoundingClientRect().top <= line) current = id;
+      const section = document.getElementById(id);
+      if (section && section.getBoundingClientRect().top <= line) current = id;
     });
     const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
     if (atEnd && window.scrollY > 0) current = "articles";
@@ -44,7 +45,7 @@
   );
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  toTop.addEventListener("click", () => {
+  toTop?.addEventListener("click", () => {
     chosen = null;
     window.scrollTo({ top: 0 });
     document.getElementById("main").focus({ preventScroll: true });
