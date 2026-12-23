@@ -49,7 +49,7 @@
 
 
 /* Typography roles across both pages */
-.brand,.footer-brand h2,.footer-logo{font-family:var(--font-heading)}
+.brand,.footer-brand h2{font-family:var(--font-heading)}
 .main-nav,.footer-nav,.text-link,.btn,.theme-toggle,.toast,.preview-body .note,.dots{font-family:var(--font-secondary)}
 
 /* ========== پایه ========== */
