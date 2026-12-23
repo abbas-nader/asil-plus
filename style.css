@@ -116,12 +116,12 @@ button{font:inherit;cursor:pointer}
 /* ========== فوتر ========== */
 .site-footer{background:radial-gradient(120% 160% at 100% 0,#1b473a,var(--green) 60%) var(--green);color:#e6ece9;padding-block:2.5rem}
 .site-footer h2{color:var(--white)}
-.footer-inner{display:grid;grid-template-columns:1.2fr 1.3fr auto;gap:2rem;align-items:start}
+.footer-inner{display:grid;grid-template-columns:1.2fr 1.3fr;gap:2rem;align-items:start}
 .footer-brand h2{font-size:1.6rem;font-weight:800}
 .footer-brand p{max-width:26rem;margin-top:.4rem;font-size:.93rem}
 .footer-nav h2{font-size:1.05rem}
 .footer-nav ul{display:flex;flex-wrap:wrap;column-gap:1rem}
-.footer-nav :is(a,button){display:flex;align-items:center;justify-content:center;min-width:40px;min-height:44px;white-space:nowrap;font-size:.93rem}
+.footer-nav :is(a,button){display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;white-space:nowrap;font-size:.93rem}
 .footer-nav :is(a[href],button):hover{text-decoration:underline;text-underline-offset:6px;color:var(--white)}
 .social{display:flex;gap:.625rem;direction:ltr}
 .social :is(a,button){display:grid;place-items:center;width:2.9rem;height:2.9rem;border:1px solid rgb(255 255 255/.35);border-radius:50%;font-size:1.05rem;transition:background-color .2s,color .2s}
@@ -157,7 +157,7 @@ button{font:inherit;cursor:pointer}
   .hero p{margin-top:.9rem}
   .btn{margin-top:.9rem}
 
-  .glance,.articles{grid-template-columns:1fr}
+  .glance,.articles{grid-template-columns:repeat(2,minmax(0,1fr))}
   .footer-inner{grid-template-columns:1fr;gap:1.25rem}
   .site-footer{padding-block:1.75rem 5rem}
 }
@@ -179,7 +179,7 @@ button{font:inherit;cursor:pointer}
 #view-about .card img{aspect-ratio:2}
 #view-about .card-body{padding-bottom:1.25rem}
 #view-about .card p{margin-bottom:0}
-#footer-about .footer-inner{grid-template-columns:1fr 1.2fr auto}
+#footer-about .footer-inner{grid-template-columns:1fr 1.2fr}
 #footer-about h2{font-size:1.05rem}
 #footer-about p{max-width:21rem;margin-top:.25rem}
 #footer-about .social{margin-top:.6rem}
@@ -228,11 +228,11 @@ body::after{content:"";position:fixed;z-index:-1;pointer-events:none;width:42rem
 .js .hero-image{animation:unveil 1.3s var(--ease) both}
 @keyframes rise{from{opacity:0;translate:0 2rem;filter:blur(8px)}}
 @keyframes unveil{from{opacity:0;clip-path:inset(12% 12% 12% 12% round 120px);scale:1.08}to{clip-path:inset(0 round 20px)}}
-.hero-image{box-shadow:var(--shadow);transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease),box-shadow .5s}
+.hero-image{box-shadow:var(--shadow);transition:box-shadow .5s}
 .hero-image:hover{box-shadow:0 34px 60px -28px rgb(21 61 50/.6)}
 
 /* دکمه‌ها: درخشش، موج کلیک و حرکت فلش */
-.btn{position:relative;overflow:hidden;isolation:isolate;transition:translate .35s var(--spring),box-shadow .3s,scale .15s;translate:var(--tx,0) var(--ty,0)}
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:box-shadow .3s,scale .15s}
 .btn:hover{transform:none;box-shadow:0 16px 28px -14px rgb(21 61 50/.8)}
 .btn:active{transform:none;scale:.97}
 .btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgb(255 255 255/.28) 50%,transparent 70%);translate:-110% 0;transition:translate .7s var(--ease)}
@@ -253,7 +253,7 @@ button.text-link{position:relative;overflow:hidden;border:0;background:none;padd
 .section h2.lined::after,.intro h1::after{width:3.5rem}
 
 /* کارت‌ها: کج شدن سه‌بعدی و نور دنبال‌کنندهٔ موس */
-.card,.glance article,.duo article{position:relative;overflow:hidden;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.card,.glance article,.duo article{position:relative;overflow:hidden}
 .js .card.reveal.in,.js .glance article.reveal.in,.js .duo article.reveal.in{transition:opacity .8s var(--ease),translate .45s var(--ease),scale .45s var(--ease),transform .25s ease-out,box-shadow .35s,border-color .35s}
 .js .card.reveal.in:hover,.js .glance article.reveal.in:hover,.js .duo article.reveal.in:hover{translate:0 -8px;box-shadow:var(--shadow);border-color:#9fbaa9}
 .card::after,.glance article::after,.duo article::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(18rem circle at var(--mx,50%) var(--my,50%),rgb(150,190,120,.2),transparent 65%)}
@@ -381,3 +381,7 @@ html:not(.js) .main-nav a[aria-current]{background:rgb(255 255 255/.14)}
 
 /* کنتراست لینک متنی هنگام هاور در تم تاریک */
 :root[data-theme="dark"] .text-link:hover{color:var(--accent)}
+
+@media (max-width:600px){
+  .glance,.articles{grid-template-columns:1fr}
+}
