@@ -87,9 +87,9 @@ button{font:inherit;cursor:pointer}
 .footer-nav :is(a,button){display:flex;align-items:center;justify-content:center;min-width:40px;min-height:44px;white-space:nowrap;font-size:.93rem}
 .footer-nav :is(a[href],button):hover{text-decoration:underline;text-underline-offset:6px;color:var(--white)}
 .social{display:flex;gap:.625rem;direction:ltr}
-.social a{display:grid;place-items:center;width:2.9rem;height:2.9rem;border:1px solid rgb(255 255 255/.35);border-radius:50%;font-size:1.05rem;transition:background-color .2s,color .2s}
-.social a:hover{background:var(--white);color:var(--green)}
-.social a:active{transform:scale(.94)}
+.social :is(a,button){display:grid;place-items:center;width:2.9rem;height:2.9rem;border:1px solid rgb(255 255 255/.35);border-radius:50%;font-size:1.05rem;transition:background-color .2s,color .2s}
+.social :is(a,button):hover{background:var(--white);color:var(--green)}
+.social :is(a,button):active{transform:scale(.94)}
 
 /* ========== پیام و دکمهٔ بازگشت ========== */
 .toast{position:fixed;inset-inline:1rem;bottom:1rem;z-index:25;width:fit-content;max-width:calc(100% - 2rem);margin-inline:auto;padding:.6rem 1.25rem;border-radius:10px;background:var(--green);color:var(--white);border:1px solid rgb(255 255 255/.3);opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
@@ -233,8 +233,8 @@ button.text-link{position:relative;overflow:hidden;border:0;background:none;padd
 .footer-inner{position:relative}
 .footer-nav :is(a,button){background:linear-gradient(currentColor,currentColor) right bottom .5rem/0 1px no-repeat;transition:background-size .35s var(--ease)}
 .footer-nav :is(a[href],button):hover{text-decoration:none;background-size:100% 1px}
-.social a{position:relative;overflow:hidden;transition:translate .35s var(--spring),rotate .35s var(--spring),background-color .25s,color .25s}
-.social a:hover{translate:0 -6px;rotate:-8deg}
+.social :is(a,button){position:relative;overflow:hidden;transition:translate .35s var(--spring),rotate .35s var(--spring),background-color .25s,color .25s}
+.social :is(a,button):hover{translate:0 -6px;rotate:-8deg}
 
 /* دکمهٔ بازگشت با حلقهٔ پیشرفت */
 .to-top{width:3.4rem;height:3.4rem;border:0;background:conic-gradient(var(--amber) calc(var(--p,0)*1turn),#cbd8d0 0);isolation:isolate;animation:pop .4s var(--spring)}
