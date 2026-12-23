@@ -69,7 +69,6 @@
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
-  const mouse = matchMedia("(hover: hover) and (pointer: fine)");
   const behavior = () => calm.matches ? "auto" : "smooth";
 
   /* ---------- ۱. پیشرفت اسکرول و هدر جمع‌شونده ---------- */
@@ -126,35 +125,7 @@
     targets.forEach(el => { el.classList.add("reveal"); seen.observe(el); });
   }
 
-  /* ---------- ۴. کج شدن سه‌بعدی و نور دنبال‌کننده ---------- */
-  function tilt(el, strength) {
-    el.addEventListener("pointermove", e => {
-      if (!mouse.matches || calm.matches) return;
-      const r = el.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      el.style.setProperty("--mx", x * 100 + "%");
-      el.style.setProperty("--my", y * 100 + "%");
-      el.style.setProperty("--ry", (x - .5) * strength + "deg");
-      el.style.setProperty("--rx", (.5 - y) * strength + "deg");
-    });
-    el.addEventListener("pointerleave", () => {
-      el.style.removeProperty("--rx");
-      el.style.removeProperty("--ry");
-    });
-  }
-  $$(".card, .glance article, .duo article").forEach(el => tilt(el, 7));
-  const heroImage = $(".hero-image");
-  if (heroImage) tilt(heroImage, 10);
-
-  /* ---------- ۵. دکمهٔ مغناطیسی و موج کلیک ---------- */
-  const cta = $(".btn");
-  cta?.addEventListener("pointermove", e => {
-    if (!mouse.matches || calm.matches) return;
-    const r = cta.getBoundingClientRect();
-    cta.style.setProperty("--tx", (e.clientX - r.left - r.width / 2) * .15 + "px");
-    cta.style.setProperty("--ty", (e.clientY - r.top - r.height / 2) * .25 + "px");
-  });
-  cta?.addEventListener("pointerleave", () => { cta.style.removeProperty("--tx"); cta.style.removeProperty("--ty"); });
+  /* ---------- ۴. بازخورد موجی هنگام کلیک ---------- */
   document.addEventListener("pointerdown", e => {
     const el = e.target.closest(".btn, button.text-link, .social a");
     if (!el || calm.matches) return;
