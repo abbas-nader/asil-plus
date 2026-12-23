@@ -1,6 +1,23 @@
 /* ========== فونت (Vazirmatn - مجوز OFL) ========== */
 @font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn.woff2") format("woff2");font-weight:100 900;font-display:swap}
 
+@font-face {
+    font-family: "Lahzeh";
+    src: url("../fonts/Lahzeh-Black.ttf") format("truetype");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "Peyda";
+    src: url("../fonts/Peyda-Medium.ttf") format("truetype");
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: "AbarLow";
+    src: url("../fonts/AbarLow-Regular.woff") format("woff");
+    font-weight: 400;
+    
 /* ========== متغیرها: رنگ و فونت را از اینجا عوض کنید ========== */
 :root{
   --green:#153d32;
