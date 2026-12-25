@@ -405,6 +405,11 @@ html:not(.js) .main-nav a[aria-current]{background:rgb(255 255 255/.14)}
 }
 
 
+/* پیوندهای راهنما در صفحه درباره ما */
+.guide-links{display:grid;gap:.65rem;list-style:none;padding:0;margin:1.25rem 0 0}
+.guide-links a{display:inline-block;color:var(--ink);text-decoration:underline;text-decoration-color:var(--amber);text-underline-offset:5px;padding:.2rem 0;transition:color .2s}
+.guide-links a:hover,.guide-links a:focus-visible{color:var(--accent)}
+
 /* صفحات مستقل مقالات */
 .article-page{max-width:860px;margin-inline:auto;padding-block:clamp(2rem,5vw,4rem)}
 .breadcrumbs{font-size:.9rem;color:var(--text);margin-bottom:1.25rem}
