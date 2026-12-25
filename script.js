@@ -233,20 +233,20 @@
 
   themeButton?.addEventListener("click", () => {
     const nextTheme = root.dataset.theme === "dark" ? "light" : "dark";
-    setTheme(nextTheme);
-
-    try {
-      localStorage.setItem("asil-theme", nextTheme);
-    } catch (error) {
-      showToast("ذخیره تنظیمات پوسته در این مرورگر در دسترس نیست.");
-    }
-
     if (document.startViewTransition && !reduceMotion.matches) {
       try {
         document.startViewTransition(() => setTheme(nextTheme));
       } catch (error) {
         setTheme(nextTheme);
       }
+    } else {
+      setTheme(nextTheme);
+    }
+
+    try {
+      localStorage.setItem("asil-theme", nextTheme);
+    } catch (error) {
+      showToast("ذخیره تنظیمات پوسته در این مرورگر در دسترس نیست.");
     }
   });
 
