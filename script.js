@@ -15,7 +15,7 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const header = $(".site-header");
   const nav = $(".main-nav");
-  const navLinks = $("a", nav || document);
+  const navLinks = $$("a", nav || document);
   const pageName = isAbout ? "about" : isArticle ? "articles" : "home";
   const currentLink = isAbout
     ? navLinks.find(link => link.getAttribute("href") === "about.html")
