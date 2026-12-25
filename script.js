@@ -20,7 +20,7 @@
   const currentLink = isAbout
     ? navLinks.find(link => link.getAttribute("href") === "about.html")
     : navLinks.find(link => link.hash === "#" + pageName);
-  currentLink?.setAttribute("aria-current", "page");
+  currentLink?.setAttribute("aria-current", isArticle ? "true" : "page");
   const progress = $(".progress");
   const toTop = $(".to-top");
   const toast = $(".toast");
@@ -121,7 +121,7 @@
     ink.setAttribute("aria-hidden", "true");
     nav.append(ink);
 
-    function moveInk(link = $('a[aria-current="page"], a[aria-current="location"]', nav)) {
+    function moveInk(link = $("a[aria-current]", nav)) {
       if (!link || !ink.isConnected) return;
       const linkRect = link.getBoundingClientRect();
       const navRect = nav.getBoundingClientRect();
@@ -232,7 +232,6 @@
     if (themeButton) {
       const dark = normalizedTheme === "dark";
       themeButton.setAttribute("aria-pressed", String(dark));
-      themeButton.setAttribute("aria-label", dark ? "فعال‌سازی تم روشن" : "فعال‌سازی تم تاریک");
     }
   }
 
