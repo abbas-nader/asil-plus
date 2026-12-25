@@ -416,6 +416,8 @@ html:not(.js) .main-nav a[aria-current]{background:rgb(255 255 255/.14)}
 .article-content li{margin-block:.35rem}
 .article-content a,.article-related a{color:var(--green);text-decoration:underline;text-underline-offset:4px}
 .article-note{padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-block:1.5rem}
-.article-related{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1.5rem}
-.article-related ul{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;list-style:none;padding:0}
+.article-related{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.75rem}
+.article-related h2{margin:0 0 1.15rem}
+.article-related ul{display:flex;flex-wrap:wrap;gap:.9rem 1.5rem;list-style:none;padding:0;margin:0}
+.article-related a{display:inline-block;padding:.2rem 0}
 @media(max-width:700px){.article-page{padding-block:1.5rem}.article-cover{aspect-ratio:4/3}}
