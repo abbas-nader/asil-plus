@@ -21,7 +21,7 @@
   const isArticle = document.body.dataset.page === "article";
   const navLinks = [...document.querySelectorAll(".main-nav a")];
   const page = isAbout ? "about" : isArticle ? "articles" : "home";
-  const currentLink = navLinks.find(link => link.hash === "#" + page);
+  const currentLink = isAbout ? navLinks.find(link => link.getAttribute("href") === "about.html") : navLinks.find(link => link.hash === "#" + page);
   if (currentLink) currentLink.setAttribute("aria-current", "page");
   const toTop = document.querySelector(".to-top");
   const toast = document.querySelector(".toast");
