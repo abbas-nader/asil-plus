@@ -82,10 +82,9 @@
   });
 
   onScroll();
-})();
 
-(() => {
-  "use strict";
+  (() => {
+    "use strict";
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
