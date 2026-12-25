@@ -352,8 +352,8 @@ body,body[data-page="about"]{background:linear-gradient(180deg,var(--bg-top),var
 
 /* بافت ظریف: برگ‌های سیب با رگبرگ */
 body::before{opacity:var(--leaf-opacity);background:var(--leaf);
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M22 58C18 36 34 20 58 22C60 46 44 62 22 58ZM16 64L48 32M30 50V40M38 42H48'/%3E%3Cpath d='M92 96C112 88 128 98 130 118C110 126 94 116 92 96ZM86 90L120 112M102 100L112 99M110 106L109 115'/%3E%3Ccircle cx='104' cy='34' r='1.6'/%3E%3Ccircle cx='38' cy='108' r='1.6'/%3E%3C/svg%3E") 0 0/140px 140px;
-  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M22 58C18 36 34 20 58 22C60 46 44 62 22 58ZM16 64L48 32M30 50V40M38 42H48'/%3E%3Cpath d='M92 96C112 88 128 98 130 118C110 126 94 116 92 96ZM86 90L120 112M102 100L112 99M110 106L109 115'/%3E%3Ccircle cx='104' cy='34' r='1.6'/%3E%3Ccircle cx='38' cy='108' r='1.6'/%3E%3C/svg%3E") 0 0/140px 140px}
+  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M22 58C18 36 34 20 58 22C60 46 44 62 22 58ZM16 64L48 32M30 50V40M38 42H48'/%3E%3Cpath d='M92 96C112 88 128 98 130 118C110 126 94 116 92 96ZM86 90L120 112M102 100L112 99M110 106L109 115'/%3E%3Ccircle cx='104' cy='34' r='1.6'/%3E%3Ccircle cx='38' cy='108' r='1.6'/%3E%3C/svg%3E");-webkit-mask-size:140px 140px;
+  mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' fill='none' stroke='%23000' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M22 58C18 36 34 20 58 22C60 46 44 62 22 58ZM16 64L48 32M30 50V40M38 42H48'/%3E%3Cpath d='M92 96C112 88 128 98 130 118C110 126 94 116 92 96ZM86 90L120 112M102 100L112 99M110 106L109 115'/%3E%3Ccircle cx='104' cy='34' r='1.6'/%3E%3Ccircle cx='38' cy='108' r='1.6'/%3E%3C/svg%3E");mask-size:140px 140px}
 
 /* هدر سبز */
 .site-header,.site-header.scrolled{background:radial-gradient(60% 220% at 85% 0,rgb(169 204 99/.22),transparent 70%),var(--header);border-bottom:1px solid rgb(255 255 255/.1)}
@@ -430,3 +430,15 @@ html:not(.js) .main-nav a[aria-current]{background:rgb(255 255 255/.14)}
 .article-related ul{display:flex;flex-wrap:wrap;gap:.9rem 1.5rem;list-style:none;padding:0;margin:0}
 .article-related a{display:inline-block;padding:.2rem 0}
 @media(max-width:700px){.article-page{padding-block:1.5rem}.article-cover{aspect-ratio:4/3}}
+
+/* اصلاحات دسترس‌پذیری و خوانایی */
+.guide-links a:hover,.guide-links a:focus-visible{color:var(--green-hover)}
+:root[data-theme="dark"] .guide-links a:hover,:root[data-theme="dark"] .guide-links a:focus-visible{color:var(--accent)}
+.breadcrumbs li{display:flex;align-items:center}
+.breadcrumbs li+li::before{content:"/" / ""}
+.breadcrumbs a,.article-related a,.guide-links a{display:inline-flex;align-items:center;min-height:44px}
+.breadcrumbs a{min-width:44px;justify-content:center}
+.guide-links{gap:.25rem;justify-items:start}
+.article-content ul{list-style:disc;padding-inline-start:1.5rem}
+.article-content ol{padding-inline-start:1.5rem}
+.social button{background:transparent;color:inherit}
