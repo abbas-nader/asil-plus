@@ -1,9 +1,28 @@
-(() => {
+(async () => {
   "use strict";
+  try {
+    const includes = [
+      ["[data-include=" + '"header"' + "]", "header.html"],
+      ["[data-include=" + '"footer"' + "]", "footer.html"]
+    ];
+    await Promise.all(includes.map(async ([selector, file]) => {
+      const target = document.querySelector(selector);
+      const response = await fetch(file);
+      if (!response.ok) throw new Error("Unable to load " + file);
+      target.outerHTML = await response.text();
+    }));
+  } catch (error) {
+    console.error("بارگذاری بخش‌های مشترک انجام نشد:", error);
+    return;
+  }
   // نشانی قدیمی index.html#about به صفحهٔ جدید منتقل می‌شود
   if (location.hash === "#about") return location.replace("about.html");
   const isAbout = document.body.dataset.page === "about";
+  const isArticle = document.body.dataset.page === "article";
   const navLinks = [...document.querySelectorAll(".main-nav a")];
+  const page = isAbout ? "about" : isArticle ? "articles" : "home";
+  const currentLink = navLinks.find(link => link.hash === "#" + page);
+  if (currentLink) currentLink.setAttribute("aria-current", "page");
   const toTop = document.querySelector(".to-top");
   const toast = document.querySelector(".toast");
   const header = document.querySelector(".site-header");
@@ -20,7 +39,7 @@
   // مشخص کردن بخش فعال در منو هنگام اسکرول
   function onScroll() {
     if (toTop) toTop.hidden = window.scrollY < 500;
-    if (isAbout) return;
+    if (isAbout || isArticle) return;
     if (chosen) return setCurrent(chosen);
     const line = header.offsetHeight + 120;
     let current = "home";
@@ -206,4 +225,6 @@
   setTheme(rootEl.dataset.theme);
 
   paint();
+})();
+
 })();
