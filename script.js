@@ -1,16 +1,42 @@
 (async () => {
   "use strict";
-  try {
+  async function loadIncludes() {
     const includes = [
-      ["[data-include=" + '"header"' + "]", "header.html"],
-      ["[data-include=" + '"footer"' + "]", "footer.html"]
+      {
+        selector: '[data-include="header"]',
+        file: "header.html",
+        expected: ".site-header"
+      },
+      {
+        selector: '[data-include="footer"]',
+        file: "footer.html",
+        expected: ".site-footer"
+      }
     ];
-    await Promise.all(includes.map(async ([selector, file]) => {
-      const target = document.querySelector(selector);
-      const response = await fetch(file);
-      if (!response.ok) throw new Error("Unable to load " + file);
-      target.outerHTML = await response.text();
+
+    const loaded = await Promise.all(includes.map(async include => {
+      const target = document.querySelector(include.selector);
+      if (!target) throw new Error("محل قرارگیری " + include.file + " در صفحه پیدا نشد.");
+
+      const response = await fetch(new URL(include.file, document.baseURI));
+      if (!response.ok) throw new Error("دریافت " + include.file + " ناموفق بود: " + response.status);
+
+      const template = document.createElement("template");
+      template.innerHTML = (await response.text()).trim();
+
+      const element = template.content.firstElementChild;
+      if (!element || !element.matches(include.expected)) {
+        throw new Error("ساختار فایل " + include.file + " معتبر نیست.");
+      }
+
+      return { target, content: template.content };
     }));
+
+    loaded.forEach(({ target, content }) => target.replaceWith(content));
+  }
+
+  try {
+    await loadIncludes();
   } catch (error) {
     console.error("بارگذاری بخش‌های مشترک انجام نشد:", error);
     return;
